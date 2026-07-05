@@ -1,9 +1,7 @@
 # Secrets
-.env
 frontend/.env.local
 
 # Local editor/agent state
-.vscode/
 .agents/
 
 # Python caches and runtime logs
@@ -33,3 +31,8 @@ Netsol_RAG_MasterDoc.docx
 chroma_db/
 bm25_index.pkl
 netsol_scraped_data/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
+node_modules
